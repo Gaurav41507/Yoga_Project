@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Kumar+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap');
+
+
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+
+body {
+  font-family: 'Arimo', sans-serif;
+}
+
+@import "tailwindcss";
+
+
+.kumar {
+  font-family: "Kumar One", system-ui;
+}
+
+.cut-bottom-left {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%, 0 80%);
+}
+
+
+
+button {
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-cut {
+  clip-path: polygon(30px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 30px);
+   /* border: 1px solid rgba(255, 255, 255, 0.4); */
+   box-shadow:
+    0 0 20px rgba(255, 255, 255, 0.8),
+    inset 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+/* @layer base {
+  body {
+    @apply bg-white dark:bg-black transition-colors duration-300;
+  }
+} */
+
+/* Hides scrollbar while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+
+.clip-hexagon {
+  clip-path: polygon(
+    25% 0%, 
+    75% 0%, 
+    100% 50%, 
+    75% 100%, 
+    25% 100%, 
+    0% 50%
+  );
+}
+
+.input {
+  @apply w-full h-[2.75rem] px-[0.75rem] rounded-[0.5rem]
+         border border-gray-300 bg-white
+         text-gray-800 placeholder-gray-400
+         focus:outline-none focus:ring-2 focus:ring-[#2F9E73]/30;
+}
+
+
+
+
+.pdf-safe,
+.pdf-safe * {
+  color: rgb(0, 0, 0) !important;
+  background-color: rgb(255, 255, 255) !important;
+  border-color: rgb(200, 200, 200) !important;
+
+  /*  CRITICAL FIX */
+  --tw-text-opacity: 1 !important;
+  --tw-bg-opacity: 1 !important;
+  --tw-border-opacity: 1 !important;
+}
+
+.pdf-safe {
+  page-break-inside: avoid;
+}
+
+.pdf-safe * {
+  page-break-inside: avoid;
+  page-break-after: auto;
+}
+
+
+
+@media (max-width: 1299px) {
+  header nav ul {
+    gap: 1.5rem !important;
+  }
+
+  header nav ul li a {
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+
+  header nav .lg\:flex a {
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+
+  header nav .lg\:flex .rounded-full {
+    padding-left: 1.4rem;
+    padding-right: 1.4rem;
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+
+  header h1 {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  header p {
+    font-size: 0.7rem;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+}
+
+
+@layer utilities {
+  .nav-text-fluid {
+    font-size: clamp(0.88rem, 0.75vw + 0.2rem, 1rem);
+  }
+
+  .nav-logo-fluid {
+    font-size: clamp(1.05rem, 1vw + 0.3rem, 1.25rem);
+  }
+
+  .nav-subtext-fluid {
+    font-size: clamp(0.65rem, 0.4vw + 0.2rem, 0.75rem);
+  }
+}
